@@ -1,0 +1,6 @@
+/build/
+/*.elf
+/*.iso
+/logs/
+/iso/boot/grub/stage2_eltorito
+/iso/boot/grub/stage2_eltorito.download
